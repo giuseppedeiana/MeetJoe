@@ -5,7 +5,7 @@ import nodemailer from "nodemailer";
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
 
   // Trust proxy so x-forwarded-proto works correctly on Cloud Run
   app.set("trust proxy", true);
