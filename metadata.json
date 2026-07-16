@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Manager Business Card",
+  "description": "A premium, minimalist digital business card and professional showcase for an elite restaurant manager, highlighting leadership, team coaching, and operations through a beautiful conductor analogy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

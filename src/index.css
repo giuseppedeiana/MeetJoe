@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-gold-50: #fbf8f1;
+  --color-gold-100: #f5eedc;
+  --color-gold-200: #eadcb9;
+  --color-gold-300: #dac38e;
+  --color-gold-400: #c6a461;
+  --color-gold-500: #b38b43;
+  --color-gold-600: #9a7235;
+  --color-gold-700: #7d592a;
+  --color-gold-800: #624322;
+  --color-gold-900: #49311a;
+}
+
+html, body {
+  background-color: #030303;
+  color: #e5e5e5;
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar for premium look */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1c1c1c;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #c6a461;
+}
+
+/* Utility to ensure high-end background textures */
+.luxury-overlay {
+  background-image: radial-gradient(circle at top right, rgba(179, 139, 67, 0.04), transparent 45%),
+                    radial-gradient(circle at bottom left, rgba(179, 139, 67, 0.02), transparent 45%);
+}
