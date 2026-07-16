@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Settings, X, RotateCcw, Save, Check } from "lucide-react";
 import { ProfileDetails } from "../types";
@@ -13,6 +13,10 @@ export default function LiveEditor({ profile, onUpdate }: LiveEditorProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [formData, setFormData] = useState<ProfileDetails>({ ...profile });
   const [isSaved, setIsSaved] = useState(false);
+
+  useEffect(() => {
+    setFormData(profile);
+  }, [profile]);
 
   // Sync state if prop updates
   const handleFieldChange = (key: keyof ProfileDetails, value: string) => {

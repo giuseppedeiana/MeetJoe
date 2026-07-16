@@ -6,7 +6,7 @@ export const DEFAULT_PROFILE: ProfileDetails = {
   subtitle: "Orchestrating Flawless Dining Experiences",
   location: "Italy - Canada - Sweden",
   email: "giuseppedeiana.info@gmail.com",
-  phone: "+44 7700 900077",
+  phone: "+46 070 6288227",
   linkedin: "https://linkedin.com/in/giuseppedeiana",
   bio: "A highly accomplished Hospitality Leader supported by an MBA and a formal background in coaching, counseling, and facilitation. I bring a unique blend of strategic business acumen and psychological insight to high-caliber culinary teams. Specialized in turning high-pressure environments into seamless, high-revenue performances where operations run flawlessly and guest satisfaction is the ultimate masterpiece.",
   conductorManifesto: "A restaurant is not just a room with food—it is a live theater. The team is the orchestra, each specialist holding an instrument of taste and hospitality. As their Conductor, I don't play the instruments myself, but I dictate the rhythm, cue the entrances, and guide the tempo. In front of me, the staff plays in complete synchrony. Behind me, the public sits, enjoying a seamless sensory symphony where every taste, scent, and gesture is in absolute harmony."

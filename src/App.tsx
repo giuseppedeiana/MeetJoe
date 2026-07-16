@@ -297,8 +297,10 @@ export default function App() {
 
       </main>
 
-      {/* Floating customize modal */}
-      <LiveEditor profile={profile} onUpdate={handleProfileUpdate} />
+      {/* Floating customize modal (Development Only) */}
+      {import.meta.env.DEV && (
+        <LiveEditor profile={profile} onUpdate={handleProfileUpdate} />
+      )}
 
       {/* Footer */}
       <footer className="border-t border-neutral-900 bg-neutral-950 px-4 py-8 md:py-12 text-center mt-20 relative z-10">
