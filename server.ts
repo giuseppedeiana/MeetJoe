@@ -7,6 +7,20 @@ async function startServer() {
   const app = express();
   const PORT = 3000;
 
+  // Trust proxy so x-forwarded-proto works correctly on Cloud Run
+  app.set("trust proxy", true);
+
+  // Force SSL in production
+  if (process.env.NODE_ENV === "production") {
+    app.use((req, res, next) => {
+      if (req.header("x-forwarded-proto") !== "https") {
+        res.redirect(`https://${req.header("host")}${req.url}`);
+      } else {
+        next();
+      }
+    });
+  }
+
   // Middleware to parse JSON bodies
   app.use(express.json());
 
